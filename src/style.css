@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0D1117;
+  --color-card: #161B22;
+  --color-card-inner: #13171E;
+  --color-border: #21262D;
+  --color-text-primary: #E0E0E0;
+  --color-text-muted: #A0A0A0;
+  --color-text-dim: #707070;
+  --color-text-faint: #555555;
+  --color-text-ghost: #444444;
+
+  --color-benner: #E8B931;
+  --color-kondratiev: #D94F4F;
+  --color-sunspot: #4FADCF;
+  --color-shmita: #8B6DB0;
+  --color-event: #FF6B6B;
+
+  --color-grid: rgba(255, 255, 255, 0.06);
+  --color-grid-strong: rgba(255, 255, 255, 0.12);
+
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+}
